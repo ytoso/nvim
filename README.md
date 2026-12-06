@@ -162,6 +162,11 @@ Language servers are installed and configured automatically via
 [mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim):
 
 - `clangd` — C / C++ / CUDA
+    - On arm, install `clangd` via package manager, and execute
+    ```bash
+    mkdir -p ~/.local/share/nvim/mason/bin ~/.local/share/nvim/mason/packages/clangd
+    ln -s $(which clangd) ~/.local/share/nvim/mason/bin/clangd
+    ```
 - `pyright` — Python (LSP) with `debugpy` (DAP)
 - `lua_ls` — Lua
 
