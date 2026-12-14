@@ -6,13 +6,15 @@ return {
 		-- optional but recommended
 		{ "nvim-telescope/telescope-fzf-native.nvim", build = "make" },
 	},
-	opts = {
-		defaults = {
-			mappings = {
-				n = {
-					["<C-d>"] = require("telescope.actions").delete_buffer,
+	opts = function()
+		return {
+			defaults = {
+				mappings = {
+					n = {
+						["<C-d>"] = require("telescope.actions").delete_buffer,
+					},
 				},
 			},
-		},
-	},
+		}
+	end,
 }
