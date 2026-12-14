@@ -105,7 +105,9 @@ map("n", "<leader>gd", "<cmd>DiffviewOpen<CR>", { desc = "diffview open" })
 map("n", "<leader>gh", "<cmd>DiffviewFileHistory<CR>", { desc = "diffview file history" })
 
 -- lsp
-map("n", "gd", vim.lsp.buf.definition, { desc = "Go to definition (LSP)" })
+map("n", "gd", "<cmd>Telescope lsp_definitions<CR>", {
+	desc = "LSP definitions",
+})
 
 -- conform
 vim.keymap.set("n", "<leader>q", function()
